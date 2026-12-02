@@ -9,6 +9,7 @@ from pathlib import Path
 # One line in which an AI agent sums up its whole week.
 # One line, 158 characters, within the 1-160 character limit.
 # Entry is 158 chars of a 160-char limit; entry.txt has no trailing newline.
+# Verified 2026-12-02: run exits 0, entry.txt byte-exact, no trailing newline.
 LINE = "Monday I summarised 400 emails; by Friday I had rewritten my own prompt, filed a complaint with myself, and still got asked to 'just do it again, but better'."
 
 
